@@ -17,8 +17,8 @@ namespace GameTime
 
     public class GameBoard
     {
-        private const int Rows = 10;
-        private const int Columns = 10;
+        private const int Rows = 100;
+        private const int Columns = 100;
 
         private bool[,] board = new bool[Rows, Columns];
 
